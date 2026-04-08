@@ -1,4 +1,4 @@
-This repository provides a minimal dynamical framework and simulation code to demonstrate how abrupt, threshold-like reorganization emerges from continuous structural drift within a fold-type slow–fast feedback system. It explores the principle that sudden behavioral transitions do not require discrete switching mechanisms but arise naturally when slow internal adaptation drives a system toward a geometric fold instability.
+This repository provides a minimal dynamical framework and simulation code(revised code) to demonstrate how abrupt, threshold-like reorganization emerges from continuous structural drift within a fold-type slow–fast feedback system. It explores the principle that sudden behavioral transitions do not require discrete switching mechanisms but arise naturally when slow internal adaptation drives a system toward a geometric fold instability.
 
 Key Features and Analysis
 
